@@ -1,3 +1,3 @@
 ## Oiee, eu me chamo Isadora! Seja bem-vinddo ao meu perfil °❀⋆.ೃ࿔*:･ 🌸
 
-![Texto Alternativo](https://i.pinimg.com/1200x/52/1d/f8/521df82185ddcb015c903a19318821b7.jpg)
+![Texto Alternativo](https://i.pinimg.com/originals/e0/e3/64/e0e364075f88ce85d355c8218199ebc8.gif)
